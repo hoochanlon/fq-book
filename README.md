@@ -1,8 +1,5 @@
 # 《这本书能让你连接互联网》
 
-|[![cc](https://i.creativecommons.org/l/by-nc/4.0/80x15.png)](http://creativecommons.org/licenses/by-nc/4.0/)|[![fq-book](https://img.shields.io/badge/%F0%9F%93%96book-fq--book-red.svg?longCache=true&style=flat-square)](https://hoochanlon.github.io/fq-book)|
-|:-:|:-:|
-
 <a href="https://trendshift.io/repositories/158034?utm_source=trendshift-badge&amp;utm_medium=badge&amp;utm_campaign=badge-trendshift-158034" target="_blank" rel="noopener noreferrer"><img src="https://trendshift.io/api/badge/trendshift/repositories/158034/daily?language=Shell" alt="hoochanlon%2Ffq-book | Trendshift" width="250" height="55"/></a> 
 <a href="https://trendshift.io/repositories/158034?utm_source=trendshift-badge&amp;utm_medium=badge&amp;utm_campaign=badge-trendshift-158034" target="_blank" rel="noopener noreferrer"><img src="https://trendshift.io/api/badge/trendshift/repositories/158034/weekly?language=Shell" alt="hoochanlon%2Ffq-book | Trendshift" width="250" height="55"/></a>
 <a href="https://trendshift.io/repositories/158034?utm_source=trendshift-badge&amp;utm_medium=badge&amp;utm_campaign=badge-trendshift-158034" target="_blank" rel="noopener noreferrer"><img src="https://trendshift.io/api/badge/trendshift/repositories/158034/monthly?language=Shell" alt="hoochanlon%2Ffq-book | Trendshift" width="250" height="55"/></a>
@@ -221,3 +218,10 @@ ProxyCommand socat - PROXY:127.0.0.1:%h:%p,proxyport=8848
 ## Star History
 
 [![Star History Chart](https://api.star-history.com/chart?repos=hoochanlon/fq-book%2Choochanlon/hamuleite&type=timeline&legend=top-left)](https://www.star-history.com/?repos=hoochanlon%2Ffq-book%2Choochanlon%2Fhamuleite&type=timeline&logscale=&legend=top-left)
+
+---
+<p align="center">
+  <a href="http://creativecommons.org/licenses/by-nc/4.0/">
+    <img src="https://i.creativecommons.org/l/by-nc/4.0/88x31.png" alt="cc">
+  </a>
+</p>
