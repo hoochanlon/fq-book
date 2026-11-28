@@ -3,11 +3,20 @@
 |[![cc](https://i.creativecommons.org/l/by-nc/4.0/80x15.png)](http://creativecommons.org/licenses/by-nc/4.0/)|[![fq-book](https://img.shields.io/badge/%F0%9F%93%96book-fq--book-red.svg?longCache=true&style=flat-square)](https://hoochanlon.github.io/fq-book)|
 |:-:|:-:|
 
+<a href="https://trendshift.io/repositories/158034?utm_source=trendshift-badge&amp;utm_medium=badge&amp;utm_campaign=badge-trendshift-158034" target="_blank" rel="noopener noreferrer"><img src="https://trendshift.io/api/badge/trendshift/repositories/158034/daily?language=Shell" alt="hoochanlon%2Ffq-book | Trendshift" width="250" height="55"/></a> 
+<a href="https://trendshift.io/repositories/158034?utm_source=trendshift-badge&amp;utm_medium=badge&amp;utm_campaign=badge-trendshift-158034" target="_blank" rel="noopener noreferrer"><img src="https://trendshift.io/api/badge/trendshift/repositories/158034/weekly?language=Shell" alt="hoochanlon%2Ffq-book | Trendshift" width="250" height="55"/></a>
+<a href="https://trendshift.io/repositories/158034?utm_source=trendshift-badge&amp;utm_medium=badge&amp;utm_campaign=badge-trendshift-158034" target="_blank" rel="noopener noreferrer"><img src="https://trendshift.io/api/badge/trendshift/repositories/158034/monthly?language=Shell" alt="hoochanlon%2Ffq-book | Trendshift" width="250" height="55"/></a>
+
 > [!important]
-> 《这本书》示例的多数网址，以及更多资料收录在 [hamuleite](https://github.com/hoochanlon/hamuleite) ，推荐相关网络切换及计算软件: [Ip-Switch](https://github.com/hoochanlon/Ip-Switch)、[network-calculator](https://github.com/hoochanlon/network-calculator)。
+> 《这本书》示例的多数网址，以及更多资料收录在 [hamuleite](https://github.com/hoochanlon/hamuleite) ，推荐相关网络切换及计算软件:
+> * [Ip-Switch](https://github.com/hoochanlon/Ip-Switch)
+> * [network-calculator](https://github.com/hoochanlon/network-calculator)。
 >
-> 不得不说，[Pawdroid/Free-servers](https://github.com/Pawdroid/Free-servers)、[YoulianBoshi/vpn](https://github.com/YoulianBoshi/vpn) 这些免费梯子真厉害，利用 cloudflare [LancelotRar/free-subs](https://github.com/LancelotRar/free-subs) 搭建节点也是可以参考的，[DiningFactory/panda-vpn-pro](https://github.com/DiningFactory/panda-vpn-pro) 低价付费机场也不失为一种选择，[clash-verge-rev](https://github.com/clash-verge-rev/clash-verge-rev) 都实现VPN的功能了，以及千种配置 [mihomo_yamls](https://github.com/HenryChiao/mihomo_yamls) 太强了！
->
+> 不得不说，[Pawdroid/Free-servers](https://github.com/Pawdroid/Free-servers)、[YoulianBoshi/vpn](https://github.com/YoulianBoshi/vpn) 这些免费梯子真厉害：
+> 
+> 利用 cloudflare [LancelotRar/free-subs](https://github.com/LancelotRar/free-subs) 搭建节点也是可以参考的，[DiningFactory/panda-vpn-pro](https://github.com/DiningFactory/panda-vpn-pro) 低价付费机场也不失为一种选择。
+> 如今 [clash-verge-rev](https://github.com/clash-verge-rev/clash-verge-rev) 都实现VPN的功能了，以及千种配置 [mihomo_yamls](https://github.com/HenryChiao/mihomo_yamls) 太强了！
+> 
 > 随着AI时代的到来，[panxunying/ai-coding-welfare](https://github.com/panxunying/ai-coding-welfare) 知道一些 AI Coding 福利站导航也不赖，我更多的是用咸鱼...
 
 ## ***intro***
