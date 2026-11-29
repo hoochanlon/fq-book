@@ -1,8 +1,11 @@
 # 《这本书能让你连接互联网》
 
+<p align="center">
 <a href="https://trendshift.io/repositories/158034?utm_source=trendshift-badge&amp;utm_medium=badge&amp;utm_campaign=badge-trendshift-158034" target="_blank" rel="noopener noreferrer"><img src="https://trendshift.io/api/badge/trendshift/repositories/158034/daily?language=Shell" alt="hoochanlon%2Ffq-book | Trendshift" width="250" height="55"/></a> 
 <a href="https://trendshift.io/repositories/158034?utm_source=trendshift-badge&amp;utm_medium=badge&amp;utm_campaign=badge-trendshift-158034" target="_blank" rel="noopener noreferrer"><img src="https://trendshift.io/api/badge/trendshift/repositories/158034/weekly?language=Shell" alt="hoochanlon%2Ffq-book | Trendshift" width="250" height="55"/></a>
 <a href="https://trendshift.io/repositories/158034?utm_source=trendshift-badge&amp;utm_medium=badge&amp;utm_campaign=badge-trendshift-158034" target="_blank" rel="noopener noreferrer"><img src="https://trendshift.io/api/badge/trendshift/repositories/158034/monthly?language=Shell" alt="hoochanlon%2Ffq-book | Trendshift" width="250" height="55"/></a>
+<a href="https://gitranks.com/repo/hoochanlon/fq-book"><img src="https://gitranks.com/badge/repo/hoochanlon/fq-book/tier-card.svg?scheme=violet" alt="hoochanlon/fq-book on GitRanks: tier"></a>
+</p>
 
 ## ***intro***
 
