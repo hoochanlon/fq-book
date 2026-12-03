@@ -1,26 +1,5 @@
 # 《这本书能让你连接互联网》
 
-##  Awards
-
-<p align="center">
-<a href="https://srclog.com/fq-book"><img src="https://srclog.com/card/repo/fq-book.svg?style=terminal" alt="hoochanlon/fq-book on SrcLog" width="640"></a><br/>
-<a href="https://trendshift.io/repositories/158034?utm_source=trendshift-badge&amp;utm_medium=badge&amp;utm_campaign=badge-trendshift-158034" target="_blank" rel="noopener noreferrer"><img src="https://trendshift.io/api/badge/trendshift/repositories/158034/daily?language=Shell" alt="hoochanlon%2Ffq-book | Trendshift" width="250" height="55"/></a> 
-<a href="https://trendshift.io/repositories/158034?utm_source=trendshift-badge&amp;utm_medium=badge&amp;utm_campaign=badge-trendshift-158034" target="_blank" rel="noopener noreferrer"><img src="https://trendshift.io/api/badge/trendshift/repositories/158034/weekly?language=Shell" alt="hoochanlon%2Ffq-book | Trendshift" width="250" height="55"/></a>
-<a href="https://trendshift.io/repositories/158034?utm_source=trendshift-badge&amp;utm_medium=badge&amp;utm_campaign=badge-trendshift-158034" target="_blank" rel="noopener noreferrer"><img src="https://trendshift.io/api/badge/trendshift/repositories/158034/monthly?language=Shell" alt="hoochanlon%2Ffq-book | Trendshift" width="250" height="55"/></a>
-<a href="https://gitranks.com/repo/hoochanlon/fq-book">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://gitranks.com/badge/repo/hoochanlon/fq-book/tier-card.svg?theme=dark">
-    <img src="https://gitranks.com/badge/repo/hoochanlon/fq-book/tier-card.svg?theme=light" alt="hoochanlon/fq-book on GitRanks: tier">
-  </picture>
-</a>
-<a href="https://gitranks.com/repo/hoochanlon/fq-book">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://gitranks.com/badge/repo/hoochanlon/fq-book/rank-card.svg?theme=dark">
-    <img src="https://gitranks.com/badge/repo/hoochanlon/fq-book/rank-card.svg?theme=light" alt="hoochanlon/fq-book on GitRanks: rank">
-  </picture>
-</a>
-</p>
-
 ## ***intro***
 
 《这本书能让你连接互联网》（以下简称《这本书》）着重于上网的方式与获取信息的技巧，并对相关流行且典型的软件做简要的上手配置，以及原理的相关说明。
@@ -232,9 +211,31 @@ ProxyCommand socat - PROXY:127.0.0.1:%h:%p,proxyport=8848
 > [!tip]
 > 接下来的 [人生进阶指南](https://github.com/byoungd/up) 、[人间防骗指南](https://github.com/QERSSD/HowToAvoidScams) 或许很有趣...当然还有 [润(run)学](https://github.com/The-Run-Philosophy-Organization/run)。
 
-## Star History
+
+## History
 
 [![Star History Chart](https://api.star-history.com/chart?repos=hoochanlon/fq-book%2Choochanlon/hamuleite&type=timeline&legend=top-left)](https://www.star-history.com/?repos=hoochanlon%2Ffq-book%2Choochanlon%2Fhamuleite&type=timeline&logscale=&legend=top-left)
+
+##  Awards
+
+<p align="center">
+<a href="https://srclog.com/fq-book"><img src="https://srclog.com/card/repo/fq-book.svg?style=terminal" alt="hoochanlon/fq-book on SrcLog" width="640"></a><br/>
+<a href="https://trendshift.io/repositories/158034?utm_source=trendshift-badge&amp;utm_medium=badge&amp;utm_campaign=badge-trendshift-158034" target="_blank" rel="noopener noreferrer"><img src="https://trendshift.io/api/badge/trendshift/repositories/158034/daily?language=Shell" alt="hoochanlon%2Ffq-book | Trendshift" width="250" height="55"/></a> 
+<a href="https://trendshift.io/repositories/158034?utm_source=trendshift-badge&amp;utm_medium=badge&amp;utm_campaign=badge-trendshift-158034" target="_blank" rel="noopener noreferrer"><img src="https://trendshift.io/api/badge/trendshift/repositories/158034/weekly?language=Shell" alt="hoochanlon%2Ffq-book | Trendshift" width="250" height="55"/></a>
+<a href="https://trendshift.io/repositories/158034?utm_source=trendshift-badge&amp;utm_medium=badge&amp;utm_campaign=badge-trendshift-158034" target="_blank" rel="noopener noreferrer"><img src="https://trendshift.io/api/badge/trendshift/repositories/158034/monthly?language=Shell" alt="hoochanlon%2Ffq-book | Trendshift" width="250" height="55"/></a>
+<a href="https://gitranks.com/repo/hoochanlon/fq-book">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://gitranks.com/badge/repo/hoochanlon/fq-book/tier-card.svg?theme=dark">
+    <img src="https://gitranks.com/badge/repo/hoochanlon/fq-book/tier-card.svg?theme=light" alt="hoochanlon/fq-book on GitRanks: tier">
+  </picture>
+</a>
+<a href="https://gitranks.com/repo/hoochanlon/fq-book">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://gitranks.com/badge/repo/hoochanlon/fq-book/rank-card.svg?theme=dark">
+    <img src="https://gitranks.com/badge/repo/hoochanlon/fq-book/rank-card.svg?theme=light" alt="hoochanlon/fq-book on GitRanks: rank">
+  </picture>
+</a>
+</p>
 
 ---
 <p align="center">
