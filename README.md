@@ -211,12 +211,7 @@ ProxyCommand socat - PROXY:127.0.0.1:%h:%p,proxyport=8848
 > [!tip]
 > 接下来的 [人生进阶指南](https://github.com/byoungd/up) 、[人间防骗指南](https://github.com/QERSSD/HowToAvoidScams) 或许很有趣...当然还有 [润(run)学](https://github.com/The-Run-Philosophy-Organization/run)。
 
-
-## History
-
-[![Star History Chart](https://api.star-history.com/chart?repos=hoochanlon/fq-book%2Choochanlon/hamuleite&type=timeline&legend=top-left)](https://www.star-history.com/?repos=hoochanlon%2Ffq-book%2Choochanlon%2Fhamuleite&type=timeline&logscale=&legend=top-left)
-
-##  Awards
+##  ***Awards***
 
 <p align="center">
 <a href="https://srclog.com/fq-book"><img src="https://srclog.com/card/repo/fq-book.svg?style=terminal" alt="hoochanlon/fq-book on SrcLog" width="640"></a><br/>
@@ -236,6 +231,11 @@ ProxyCommand socat - PROXY:127.0.0.1:%h:%p,proxyport=8848
   </picture>
 </a>
 </p>
+
+## ***History***
+
+[![Star History Chart](https://api.star-history.com/chart?repos=hoochanlon/fq-book%2Choochanlon/hamuleite&type=timeline&legend=top-left)](https://www.star-history.com/?repos=hoochanlon%2Ffq-book%2Choochanlon%2Fhamuleite&type=timeline&logscale=&legend=top-left)
+
 
 ---
 <p align="center">
